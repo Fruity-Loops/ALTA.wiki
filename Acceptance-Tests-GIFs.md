@@ -1,12 +1,12 @@
 # Acceptance Test GIFs
 The following US have been implemented. Each US is linked to an Acceptance Test:
 
-* [US-1.1: System administrator creates a system administrator account](#US-1.1)
-* [US-1.2: System administrator modifies their account information](#US-1.2)
-* [US-1.3: System administrator manages organizations](#US-1.3)
-* [US-1.4: System administrator create organization's employee's accounts](#US-1.4)
-* [US-1.5: System administrator modifies an organization's employee's account information](#US-1.5-and-US-1.6)
-* [US-1.6: System administrator modifies an organization's employee's account status](#S-1.5-and-US-1.6)
+* [US-1.1: System administrator creates a system administrator account](#us-11)
+* [US-1.2: System administrator modifies their account information](#us-12)
+* [US-1.3: System administrator manages organizations](#us-13)
+* [US-1.4: System administrator create organization's employee's accounts](#us-14)
+* [US-1.5: System administrator modifies an organization's employee's account information](#us-15-and-us-16)
+* [US-1.6: System administrator modifies an organization's employee's account status](#us-15-and-us-16)
 
 ## US-1.1
 Link to [AT-1.1](https://github.com/Fruity-Loops/ALTA/issues/129).
